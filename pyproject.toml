@@ -2,6 +2,8 @@
 name = "supermimic-walker"
 version = "0.1.0"
 description = "The SuperMimic training loop on a two-legged walker, small enough for a laptop"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.13,<3.14"
 dependencies = ["torch>=2.9", "mujoco>=3.3", "numpy", "matplotlib", "pillow"]
 

@@ -58,3 +58,7 @@ Needs a Mac with Apple silicon. Change `device` in `src/supermimic_walker/config
 - **Higher learning rate:** 2e-3 instead of 2e-4.
 - **The controller sees more than a real robot could,** such as its own forward speed, with a little noise added.
 - **Left out:** recorded motions, observation history, and practising hard motions more often.
+
+## License
+
+[MIT](LICENSE)
