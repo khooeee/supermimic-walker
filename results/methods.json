@@ -1,0 +1,806 @@
+[
+ {
+  "method": "supermimic",
+  "seed": 0,
+  "scores": [
+   {
+    "iteration": 0,
+    "sim_steps": 0,
+    "return": 0.4083331823348999,
+    "fall_rate": 0.35546875,
+    "speed_error": 1.0017510652542114,
+    "seconds": 0.0
+   },
+   {
+    "iteration": 65,
+    "sim_steps": 137216,
+    "return": 0.14269258081912994,
+    "fall_rate": 1.0,
+    "speed_error": 0.9803375601768494,
+    "seconds": 6.025844852306181
+   },
+   {
+    "iteration": 130,
+    "sim_steps": 270336,
+    "return": 0.8732778429985046,
+    "fall_rate": 0.0,
+    "speed_error": 0.14667360484600067,
+    "seconds": 12.051689704612363
+   },
+   {
+    "iteration": 195,
+    "sim_steps": 403456,
+    "return": 0.9008187055587769,
+    "fall_rate": 0.0,
+    "speed_error": 0.15425826609134674,
+    "seconds": 18.077534556918543
+   },
+   {
+    "iteration": 259,
+    "sim_steps": 534528,
+    "return": 0.9272812604904175,
+    "fall_rate": 0.0,
+    "speed_error": 0.11822628974914551,
+    "seconds": 24.010674103804632
+   },
+   {
+    "iteration": 324,
+    "sim_steps": 667648,
+    "return": 0.9323974251747131,
+    "fall_rate": 0.0,
+    "speed_error": 0.10624313354492188,
+    "seconds": 30.03651895611081
+   },
+   {
+    "iteration": 389,
+    "sim_steps": 800768,
+    "return": 0.9378007650375366,
+    "fall_rate": 0.0,
+    "speed_error": 0.0967409685254097,
+    "seconds": 36.062363808417
+   },
+   {
+    "iteration": 454,
+    "sim_steps": 933888,
+    "return": 0.9431378841400146,
+    "fall_rate": 0.0,
+    "speed_error": 0.09226561337709427,
+    "seconds": 42.088208660723176
+   },
+   {
+    "iteration": 518,
+    "sim_steps": 1064960,
+    "return": 0.9422782063484192,
+    "fall_rate": 0.0,
+    "speed_error": 0.0970229059457779,
+    "seconds": 48.021348207609265
+   },
+   {
+    "iteration": 583,
+    "sim_steps": 1198080,
+    "return": 0.9464406967163086,
+    "fall_rate": 0.0,
+    "speed_error": 0.08033102750778198,
+    "seconds": 54.04719305991544
+   },
+   {
+    "iteration": 648,
+    "sim_steps": 1331200,
+    "return": 0.9457180500030518,
+    "fall_rate": 0.0,
+    "speed_error": 0.086162269115448,
+    "seconds": 60.07303791222162
+   },
+   {
+    "iteration": 713,
+    "sim_steps": 1464320,
+    "return": 0.9485667943954468,
+    "fall_rate": 0.0,
+    "speed_error": 0.07764843851327896,
+    "seconds": 66.0988827645278
+   },
+   {
+    "iteration": 777,
+    "sim_steps": 1595392,
+    "return": 0.949720025062561,
+    "fall_rate": 0.0,
+    "speed_error": 0.07365036010742188,
+    "seconds": 72.0320223114139
+   },
+   {
+    "iteration": 842,
+    "sim_steps": 1728512,
+    "return": 0.9503644704818726,
+    "fall_rate": 0.0,
+    "speed_error": 0.0700395479798317,
+    "seconds": 78.05786716372008
+   },
+   {
+    "iteration": 907,
+    "sim_steps": 1861632,
+    "return": 0.9509727358818054,
+    "fall_rate": 0.0,
+    "speed_error": 0.06822320818901062,
+    "seconds": 84.08371201602625
+   },
+   {
+    "iteration": 971,
+    "sim_steps": 1992704,
+    "return": 0.9510746598243713,
+    "fall_rate": 0.0,
+    "speed_error": 0.06785324215888977,
+    "seconds": 90.01685156291234
+   }
+  ]
+ },
+ {
+  "method": "supermimic",
+  "seed": 1,
+  "scores": [
+   {
+    "iteration": 0,
+    "sim_steps": 0,
+    "return": 0.5010886788368225,
+    "fall_rate": 0.12109375,
+    "speed_error": 0.99516761302948,
+    "seconds": 0.0
+   },
+   {
+    "iteration": 65,
+    "sim_steps": 137216,
+    "return": 0.18728236854076385,
+    "fall_rate": 0.8125,
+    "speed_error": 0.7586012482643127,
+    "seconds": 6.025844852306181
+   },
+   {
+    "iteration": 130,
+    "sim_steps": 270336,
+    "return": 0.6159616708755493,
+    "fall_rate": 0.015625,
+    "speed_error": 0.274924099445343,
+    "seconds": 12.051689704612363
+   },
+   {
+    "iteration": 195,
+    "sim_steps": 403456,
+    "return": 0.7443957328796387,
+    "fall_rate": 0.0,
+    "speed_error": 0.23095832765102386,
+    "seconds": 18.077534556918543
+   },
+   {
+    "iteration": 259,
+    "sim_steps": 534528,
+    "return": 0.8926701545715332,
+    "fall_rate": 0.0,
+    "speed_error": 0.15748342871665955,
+    "seconds": 24.010674103804632
+   },
+   {
+    "iteration": 324,
+    "sim_steps": 667648,
+    "return": 0.9302710294723511,
+    "fall_rate": 0.0,
+    "speed_error": 0.093868687748909,
+    "seconds": 30.03651895611081
+   },
+   {
+    "iteration": 389,
+    "sim_steps": 800768,
+    "return": 0.9310906529426575,
+    "fall_rate": 0.0,
+    "speed_error": 0.11022212356328964,
+    "seconds": 36.062363808417
+   },
+   {
+    "iteration": 454,
+    "sim_steps": 933888,
+    "return": 0.9245007038116455,
+    "fall_rate": 0.0,
+    "speed_error": 0.13678644597530365,
+    "seconds": 42.088208660723176
+   },
+   {
+    "iteration": 518,
+    "sim_steps": 1064960,
+    "return": 0.9462713599205017,
+    "fall_rate": 0.0,
+    "speed_error": 0.07282239198684692,
+    "seconds": 48.021348207609265
+   },
+   {
+    "iteration": 583,
+    "sim_steps": 1198080,
+    "return": 0.9445897936820984,
+    "fall_rate": 0.0,
+    "speed_error": 0.08271975070238113,
+    "seconds": 54.04719305991544
+   },
+   {
+    "iteration": 648,
+    "sim_steps": 1331200,
+    "return": 0.947644829750061,
+    "fall_rate": 0.0,
+    "speed_error": 0.07355204969644547,
+    "seconds": 60.07303791222162
+   },
+   {
+    "iteration": 713,
+    "sim_steps": 1464320,
+    "return": 0.9487890005111694,
+    "fall_rate": 0.0,
+    "speed_error": 0.0705864205956459,
+    "seconds": 66.0988827645278
+   },
+   {
+    "iteration": 777,
+    "sim_steps": 1595392,
+    "return": 0.9490478038787842,
+    "fall_rate": 0.0,
+    "speed_error": 0.06978297233581543,
+    "seconds": 72.0320223114139
+   },
+   {
+    "iteration": 842,
+    "sim_steps": 1728512,
+    "return": 0.949963390827179,
+    "fall_rate": 0.0,
+    "speed_error": 0.06696029752492905,
+    "seconds": 78.05786716372008
+   },
+   {
+    "iteration": 907,
+    "sim_steps": 1861632,
+    "return": 0.9502161145210266,
+    "fall_rate": 0.0,
+    "speed_error": 0.06742329150438309,
+    "seconds": 84.08371201602625
+   },
+   {
+    "iteration": 971,
+    "sim_steps": 1992704,
+    "return": 0.9502532482147217,
+    "fall_rate": 0.0,
+    "speed_error": 0.06782496720552444,
+    "seconds": 90.01685156291234
+   }
+  ]
+ },
+ {
+  "method": "supermimic",
+  "seed": 2,
+  "scores": [
+   {
+    "iteration": 0,
+    "sim_steps": 0,
+    "return": 0.4724213182926178,
+    "fall_rate": 0.1796875,
+    "speed_error": 1.0038132667541504,
+    "seconds": 0.0
+   },
+   {
+    "iteration": 65,
+    "sim_steps": 137216,
+    "return": 0.3066021502017975,
+    "fall_rate": 0.40234375,
+    "speed_error": 1.0304558277130127,
+    "seconds": 6.025844852306181
+   },
+   {
+    "iteration": 130,
+    "sim_steps": 270336,
+    "return": 0.4904826879501343,
+    "fall_rate": 0.4453125,
+    "speed_error": 0.4069393277168274,
+    "seconds": 12.051689704612363
+   },
+   {
+    "iteration": 195,
+    "sim_steps": 403456,
+    "return": 0.8535787463188171,
+    "fall_rate": 0.0,
+    "speed_error": 0.1464507132768631,
+    "seconds": 18.077534556918543
+   },
+   {
+    "iteration": 259,
+    "sim_steps": 534528,
+    "return": 0.924685537815094,
+    "fall_rate": 0.0,
+    "speed_error": 0.10716168582439423,
+    "seconds": 24.010674103804632
+   },
+   {
+    "iteration": 324,
+    "sim_steps": 667648,
+    "return": 0.9258750677108765,
+    "fall_rate": 0.0,
+    "speed_error": 0.12250525504350662,
+    "seconds": 30.03651895611081
+   },
+   {
+    "iteration": 389,
+    "sim_steps": 800768,
+    "return": 0.9411827921867371,
+    "fall_rate": 0.0,
+    "speed_error": 0.08993861824274063,
+    "seconds": 36.062363808417
+   },
+   {
+    "iteration": 454,
+    "sim_steps": 933888,
+    "return": 0.9434303045272827,
+    "fall_rate": 0.0,
+    "speed_error": 0.08049632608890533,
+    "seconds": 42.088208660723176
+   },
+   {
+    "iteration": 518,
+    "sim_steps": 1064960,
+    "return": 0.9460508823394775,
+    "fall_rate": 0.0,
+    "speed_error": 0.08095274120569229,
+    "seconds": 48.021348207609265
+   },
+   {
+    "iteration": 583,
+    "sim_steps": 1198080,
+    "return": 0.9475715160369873,
+    "fall_rate": 0.0,
+    "speed_error": 0.07735290378332138,
+    "seconds": 54.04719305991544
+   },
+   {
+    "iteration": 648,
+    "sim_steps": 1331200,
+    "return": 0.9420806169509888,
+    "fall_rate": 0.0,
+    "speed_error": 0.09792476147413254,
+    "seconds": 60.07303791222162
+   },
+   {
+    "iteration": 713,
+    "sim_steps": 1464320,
+    "return": 0.9481298327445984,
+    "fall_rate": 0.0,
+    "speed_error": 0.07871217280626297,
+    "seconds": 66.0988827645278
+   },
+   {
+    "iteration": 777,
+    "sim_steps": 1595392,
+    "return": 0.9502922892570496,
+    "fall_rate": 0.0,
+    "speed_error": 0.07101907581090927,
+    "seconds": 72.0320223114139
+   },
+   {
+    "iteration": 842,
+    "sim_steps": 1728512,
+    "return": 0.9505591988563538,
+    "fall_rate": 0.0,
+    "speed_error": 0.07094681262969971,
+    "seconds": 78.05786716372008
+   },
+   {
+    "iteration": 907,
+    "sim_steps": 1861632,
+    "return": 0.9509463906288147,
+    "fall_rate": 0.0,
+    "speed_error": 0.07019516080617905,
+    "seconds": 84.08371201602625
+   },
+   {
+    "iteration": 971,
+    "sim_steps": 1992704,
+    "return": 0.9508911371231079,
+    "fall_rate": 0.0,
+    "speed_error": 0.07132455706596375,
+    "seconds": 90.01685156291234
+   }
+  ]
+ },
+ {
+  "method": "ppo",
+  "seed": 0,
+  "scores": [
+   {
+    "iteration": 0,
+    "sim_steps": 0,
+    "return": 0.4540942907333374,
+    "fall_rate": 0.21875,
+    "speed_error": 1.0090432167053223,
+    "seconds": 0.0
+   },
+   {
+    "iteration": 30,
+    "sim_steps": 368640,
+    "return": 0.6314275860786438,
+    "fall_rate": 0.0,
+    "speed_error": 0.6964287161827087,
+    "seconds": 6.167809187274543
+   },
+   {
+    "iteration": 59,
+    "sim_steps": 724992,
+    "return": 0.7738497257232666,
+    "fall_rate": 0.0,
+    "speed_error": 0.28511711955070496,
+    "seconds": 12.130024734973267
+   },
+   {
+    "iteration": 88,
+    "sim_steps": 1081344,
+    "return": 0.8595569133758545,
+    "fall_rate": 0.0,
+    "speed_error": 0.16283832490444183,
+    "seconds": 18.09224028267199
+   },
+   {
+    "iteration": 117,
+    "sim_steps": 1437696,
+    "return": 0.8970965147018433,
+    "fall_rate": 0.0,
+    "speed_error": 0.12299397587776184,
+    "seconds": 24.054455830370717
+   },
+   {
+    "iteration": 146,
+    "sim_steps": 1794048,
+    "return": 0.9125698804855347,
+    "fall_rate": 0.0,
+    "speed_error": 0.1130295917391777,
+    "seconds": 30.01667137806944
+   },
+   {
+    "iteration": 176,
+    "sim_steps": 2162688,
+    "return": 0.9230431318283081,
+    "fall_rate": 0.0,
+    "speed_error": 0.09950394928455353,
+    "seconds": 36.18448056534398
+   },
+   {
+    "iteration": 205,
+    "sim_steps": 2519040,
+    "return": 0.9275954961776733,
+    "fall_rate": 0.0,
+    "speed_error": 0.09825453907251358,
+    "seconds": 42.14669611304271
+   },
+   {
+    "iteration": 234,
+    "sim_steps": 2875392,
+    "return": 0.9305467009544373,
+    "fall_rate": 0.0,
+    "speed_error": 0.09636478126049042,
+    "seconds": 48.108911660741434
+   },
+   {
+    "iteration": 263,
+    "sim_steps": 3231744,
+    "return": 0.9342477321624756,
+    "fall_rate": 0.0,
+    "speed_error": 0.0897638127207756,
+    "seconds": 54.07112720844015
+   },
+   {
+    "iteration": 292,
+    "sim_steps": 3588096,
+    "return": 0.9351506233215332,
+    "fall_rate": 0.0,
+    "speed_error": 0.08998611569404602,
+    "seconds": 60.03334275613888
+   },
+   {
+    "iteration": 322,
+    "sim_steps": 3956736,
+    "return": 0.9367854595184326,
+    "fall_rate": 0.0,
+    "speed_error": 0.08640071004629135,
+    "seconds": 66.20115194341342
+   },
+   {
+    "iteration": 351,
+    "sim_steps": 4313088,
+    "return": 0.9383859038352966,
+    "fall_rate": 0.0,
+    "speed_error": 0.08288449048995972,
+    "seconds": 72.16336749111214
+   },
+   {
+    "iteration": 380,
+    "sim_steps": 4669440,
+    "return": 0.9386968612670898,
+    "fall_rate": 0.0,
+    "speed_error": 0.08328515291213989,
+    "seconds": 78.12558303881087
+   },
+   {
+    "iteration": 409,
+    "sim_steps": 5025792,
+    "return": 0.9395114183425903,
+    "fall_rate": 0.0,
+    "speed_error": 0.08335559070110321,
+    "seconds": 84.08779858650959
+   },
+   {
+    "iteration": 438,
+    "sim_steps": 5382144,
+    "return": 0.9408541917800903,
+    "fall_rate": 0.0,
+    "speed_error": 0.07832328230142593,
+    "seconds": 90.05001413420833
+   }
+  ]
+ },
+ {
+  "method": "ppo",
+  "seed": 1,
+  "scores": [
+   {
+    "iteration": 0,
+    "sim_steps": 0,
+    "return": 0.3579005002975464,
+    "fall_rate": 0.44140625,
+    "speed_error": 0.9784594774246216,
+    "seconds": 0.0
+   },
+   {
+    "iteration": 30,
+    "sim_steps": 368640,
+    "return": 0.6563796997070312,
+    "fall_rate": 0.0,
+    "speed_error": 0.7303411960601807,
+    "seconds": 6.167809187274543
+   },
+   {
+    "iteration": 59,
+    "sim_steps": 724992,
+    "return": 0.7696877717971802,
+    "fall_rate": 0.00390625,
+    "speed_error": 0.28438514471054077,
+    "seconds": 12.130024734973267
+   },
+   {
+    "iteration": 88,
+    "sim_steps": 1081344,
+    "return": 0.8628696203231812,
+    "fall_rate": 0.0,
+    "speed_error": 0.15588894486427307,
+    "seconds": 18.09224028267199
+   },
+   {
+    "iteration": 117,
+    "sim_steps": 1437696,
+    "return": 0.8976682424545288,
+    "fall_rate": 0.0,
+    "speed_error": 0.12358929216861725,
+    "seconds": 24.054455830370717
+   },
+   {
+    "iteration": 146,
+    "sim_steps": 1794048,
+    "return": 0.9132580757141113,
+    "fall_rate": 0.0,
+    "speed_error": 0.1138022318482399,
+    "seconds": 30.01667137806944
+   },
+   {
+    "iteration": 176,
+    "sim_steps": 2162688,
+    "return": 0.9210092425346375,
+    "fall_rate": 0.00390625,
+    "speed_error": 0.09926362335681915,
+    "seconds": 36.18448056534398
+   },
+   {
+    "iteration": 205,
+    "sim_steps": 2519040,
+    "return": 0.9286221861839294,
+    "fall_rate": 0.0,
+    "speed_error": 0.09399139136075974,
+    "seconds": 42.14669611304271
+   },
+   {
+    "iteration": 234,
+    "sim_steps": 2875392,
+    "return": 0.9319605827331543,
+    "fall_rate": 0.0,
+    "speed_error": 0.09116890281438828,
+    "seconds": 48.108911660741434
+   },
+   {
+    "iteration": 263,
+    "sim_steps": 3231744,
+    "return": 0.9348742365837097,
+    "fall_rate": 0.0,
+    "speed_error": 0.08606402575969696,
+    "seconds": 54.07112720844015
+   },
+   {
+    "iteration": 292,
+    "sim_steps": 3588096,
+    "return": 0.9372034072875977,
+    "fall_rate": 0.0,
+    "speed_error": 0.08186732977628708,
+    "seconds": 60.03334275613888
+   },
+   {
+    "iteration": 322,
+    "sim_steps": 3956736,
+    "return": 0.9382964968681335,
+    "fall_rate": 0.0,
+    "speed_error": 0.0827142745256424,
+    "seconds": 66.20115194341342
+   },
+   {
+    "iteration": 351,
+    "sim_steps": 4313088,
+    "return": 0.9394963979721069,
+    "fall_rate": 0.0,
+    "speed_error": 0.08315730094909668,
+    "seconds": 72.16336749111214
+   },
+   {
+    "iteration": 380,
+    "sim_steps": 4669440,
+    "return": 0.9412999153137207,
+    "fall_rate": 0.0,
+    "speed_error": 0.07905153930187225,
+    "seconds": 78.12558303881087
+   },
+   {
+    "iteration": 409,
+    "sim_steps": 5025792,
+    "return": 0.9413204193115234,
+    "fall_rate": 0.0,
+    "speed_error": 0.07940178364515305,
+    "seconds": 84.08779858650959
+   },
+   {
+    "iteration": 438,
+    "sim_steps": 5382144,
+    "return": 0.941757082939148,
+    "fall_rate": 0.0,
+    "speed_error": 0.07797764241695404,
+    "seconds": 90.05001413420833
+   }
+  ]
+ },
+ {
+  "method": "ppo",
+  "seed": 2,
+  "scores": [
+   {
+    "iteration": 0,
+    "sim_steps": 0,
+    "return": 0.43919262290000916,
+    "fall_rate": 0.25,
+    "speed_error": 1.0083575248718262,
+    "seconds": 0.0
+   },
+   {
+    "iteration": 30,
+    "sim_steps": 368640,
+    "return": 0.6413171291351318,
+    "fall_rate": 0.0,
+    "speed_error": 0.6928892135620117,
+    "seconds": 6.167809187274543
+   },
+   {
+    "iteration": 59,
+    "sim_steps": 724992,
+    "return": 0.7236630916595459,
+    "fall_rate": 0.00390625,
+    "speed_error": 0.3452191948890686,
+    "seconds": 12.130024734973267
+   },
+   {
+    "iteration": 88,
+    "sim_steps": 1081344,
+    "return": 0.8298929333686829,
+    "fall_rate": 0.0,
+    "speed_error": 0.20228566229343414,
+    "seconds": 18.09224028267199
+   },
+   {
+    "iteration": 117,
+    "sim_steps": 1437696,
+    "return": 0.8886916637420654,
+    "fall_rate": 0.0,
+    "speed_error": 0.13047948479652405,
+    "seconds": 24.054455830370717
+   },
+   {
+    "iteration": 146,
+    "sim_steps": 1794048,
+    "return": 0.9121646285057068,
+    "fall_rate": 0.0,
+    "speed_error": 0.11001023650169373,
+    "seconds": 30.01667137806944
+   },
+   {
+    "iteration": 176,
+    "sim_steps": 2162688,
+    "return": 0.9221801161766052,
+    "fall_rate": 0.0,
+    "speed_error": 0.10095984488725662,
+    "seconds": 36.18448056534398
+   },
+   {
+    "iteration": 205,
+    "sim_steps": 2519040,
+    "return": 0.926538348197937,
+    "fall_rate": 0.0,
+    "speed_error": 0.09624490886926651,
+    "seconds": 42.14669611304271
+   },
+   {
+    "iteration": 234,
+    "sim_steps": 2875392,
+    "return": 0.9312804341316223,
+    "fall_rate": 0.0,
+    "speed_error": 0.09189654886722565,
+    "seconds": 48.108911660741434
+   },
+   {
+    "iteration": 263,
+    "sim_steps": 3231744,
+    "return": 0.9339513182640076,
+    "fall_rate": 0.0,
+    "speed_error": 0.08692905306816101,
+    "seconds": 54.07112720844015
+   },
+   {
+    "iteration": 292,
+    "sim_steps": 3588096,
+    "return": 0.9359924793243408,
+    "fall_rate": 0.0,
+    "speed_error": 0.08619395643472672,
+    "seconds": 60.03334275613888
+   },
+   {
+    "iteration": 322,
+    "sim_steps": 3956736,
+    "return": 0.9381521940231323,
+    "fall_rate": 0.0,
+    "speed_error": 0.08270950615406036,
+    "seconds": 66.20115194341342
+   },
+   {
+    "iteration": 351,
+    "sim_steps": 4313088,
+    "return": 0.9396783709526062,
+    "fall_rate": 0.0,
+    "speed_error": 0.07883461564779282,
+    "seconds": 72.16336749111214
+   },
+   {
+    "iteration": 380,
+    "sim_steps": 4669440,
+    "return": 0.9401400685310364,
+    "fall_rate": 0.0,
+    "speed_error": 0.07975738495588303,
+    "seconds": 78.12558303881087
+   },
+   {
+    "iteration": 409,
+    "sim_steps": 5025792,
+    "return": 0.9407615065574646,
+    "fall_rate": 0.0,
+    "speed_error": 0.07958430796861649,
+    "seconds": 84.08779858650959
+   },
+   {
+    "iteration": 438,
+    "sim_steps": 5382144,
+    "return": 0.9420203566551208,
+    "fall_rate": 0.0,
+    "speed_error": 0.0767575055360794,
+    "seconds": 90.05001413420833
+   }
+  ]
+ }
+]

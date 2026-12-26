@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Walker, live</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --page: #ffffff; --ink: #191919; --muted: #666666; --line: #d0d0d0;
+    --near: #257de0; --far: #f47230;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --page: #191919; --ink: #efefef; --muted: #9c9c9c; --line: #4a4a4a;
+      --near: #338ced; --far: #e76624;
+    }
+  }
+  body {
+    margin: 0 auto; padding: 24px 20px; max-width: 860px;
+    background: var(--page); color: var(--ink); font: 16px/1.5 system-ui, sans-serif;
+  }
+  h1 { margin: 0; font-size: 22px; }
+  p { margin: 4px 0 16px; color: var(--muted); }
+  canvas { display: block; width: 100%; height: clamp(260px, 50vh, 440px); }
+  .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 16px; }
+  label { display: flex; align-items: center; gap: 12px; flex: 1 1 320px; white-space: nowrap; }
+  input { flex: 1; min-width: 120px; accent-color: var(--near); }
+  button {
+    padding: 8px 14px; border: 1px solid var(--line); border-radius: 8px;
+    background: transparent; color: inherit; font: inherit; cursor: pointer;
+  }
+  #status { margin-top: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+</style>
+</head>
+<body>
+<h1>Walker, live</h1>
+<p>The trained controller in the real simulator. Set a speed, or push the walker with the buttons or
+the left and right arrow keys.</p>
+<canvas id="view"></canvas>
+<div class="controls">
+  <label>Speed <input id="speed" type="range" min="0" max="2" step="0.1" value="1"></label>
+  <button id="back">← Push back</button>
+  <button id="forward">Push forward →</button>
+</div>
+<div id="status">Connecting</div>
+<script>
+const canvas = document.getElementById("view"), slider = document.getElementById("speed");
+const status = document.getElementById("status");
+const VIEW_WIDTH = 4.2; // metres across the screen
+
+function send(change) {
+  fetch("/control", { method: "POST", body: JSON.stringify(change) });
+}
+
+function draw({ limbs }) {
+  const ratio = window.devicePixelRatio || 1;
+  const width = canvas.clientWidth, height = canvas.clientHeight;
+  canvas.width = Math.round(width * ratio);
+  canvas.height = Math.round(height * ratio);
+  const style = getComputedStyle(document.documentElement);
+  const color = (name) => style.getPropertyValue(name).trim();
+  const pen = canvas.getContext("2d");
+  pen.scale(ratio, ratio);
+  const metre = Math.min(width / VIEW_WIDTH, (height - 60) / 1.55), floor = height - 40;
+  const middle = limbs[0].from[0]; // the camera follows the hips
+  const toX = (x) => width / 2 + (x - middle) * metre, toY = (z) => floor - z * metre;
+
+  pen.fillStyle = pen.strokeStyle = color("--line");
+  pen.fillRect(0, floor, width, 2);
+  pen.fillStyle = color("--muted");
+  pen.font = "13px system-ui, sans-serif";
+  pen.textAlign = "center";
+  const reach = width / 2 / metre;
+  for (let mark = Math.ceil(middle - reach); mark <= middle + reach; mark++) {
+    pen.fillRect(toX(mark) - 0.5, floor, 1, 8);
+    pen.fillText(`${mark} m`, toX(mark), floor + 24);
+  }
+  pen.lineCap = "round";
+  const order = ["left", "torso", "right"]; // furthest first
+  for (const side of order) {
+    pen.strokeStyle = color({ left: "--far", torso: "--ink", right: "--near" }[side]);
+    for (const limb of limbs.filter((l) => l.name.startsWith(side))) {
+      pen.lineWidth = 2 * limb.radius * metre;
+      pen.beginPath();
+      pen.moveTo(toX(limb.from[0]), toY(limb.from[1]));
+      pen.lineTo(toX(limb.to[0]), toY(limb.to[1]));
+      pen.stroke();
+    }
+  }
+}
+
+const frames = new EventSource("/frames");
+frames.onmessage = (event) => {
+  const frame = JSON.parse(event.data);
+  draw(frame);
+  status.textContent = `Asked for ${frame.asked.toFixed(1)} m/s, going ${frame.speed.toFixed(1)} m/s. `
+    + `Falls: ${frame.falls}`;
+};
+frames.onerror = () => (status.textContent = "Stopped. Run scripts/watch.py to start it again.");
+
+slider.addEventListener("input", () => send({ speed: Number(slider.value) }));
+document.getElementById("back").addEventListener("click", () => send({ push: -1 }));
+document.getElementById("forward").addEventListener("click", () => send({ push: 1 }));
+document.addEventListener("keydown", (event) => {
+  if (event.target === slider) return; // there the arrows move the slider
+  if (event.key === "ArrowLeft") send({ push: -1 });
+  if (event.key === "ArrowRight") send({ push: 1 });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+[project]
+name = "supermimic-walker"
+version = "0.1.0"
+description = "The SuperMimic training loop on a two-legged walker, small enough for a laptop"
+requires-python = ">=3.13,<3.14"
+dependencies = ["torch>=2.9", "mujoco>=3.3", "numpy", "matplotlib", "pillow"]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/supermimic_walker"]
+
+[tool.ruff]
+line-length = 100
